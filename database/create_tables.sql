@@ -69,3 +69,16 @@ CREATE TABLE `panne_moto` (
     CONSTRAINT `fk_panne_moto` FOREIGN KEY (`moto_id`) REFERENCES `moto`(`id`),
     CONSTRAINT `chk_panne_dates` CHECK (`date_fin` IS NULL OR `date_fin` > `date_debut`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `parametre_salaire` (
+    `id`                INT           AUTO_INCREMENT PRIMARY KEY,
+    `moto_id`           INT           NOT NULL,
+    `versement_minimum` DECIMAL(12, 2) NOT NULL DEFAULT 0.00,
+    `pourcentage_1`     DECIMAL(5, 2)  NOT NULL DEFAULT 25.00,
+    `pourcentage_2`     DECIMAL(5, 2)  NOT NULL DEFAULT 8.00,
+    `date_debut`        DATE          NOT NULL,
+    `date_fin`          DATE          NULL,
+    CONSTRAINT `fk_param_salaire_moto` FOREIGN KEY (`moto_id`) REFERENCES `moto`(`id`),
+    CONSTRAINT `chk_param_salaire_dates` CHECK (`date_fin` IS NULL OR `date_fin` >= `date_debut`),
+    CONSTRAINT `chk_param_salaire_vals` CHECK (`versement_minimum` >= 0 AND `pourcentage_1` >= 0 AND `pourcentage_2` >= 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

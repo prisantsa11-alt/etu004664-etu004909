@@ -63,7 +63,7 @@
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) |ETU004664 | Fait | |
 | [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |ETU004909 | Fait | |
 | [x] | Table des pannes de moto (date de début, date de fin) |ETU004664 | Fait | |
-| [] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |ETU004664 | Fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
