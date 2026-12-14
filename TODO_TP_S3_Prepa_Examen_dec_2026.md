@@ -57,7 +57,7 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |ETU004909| Fait | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
+| [x] | Modèle conceptuel de données (MCD) dessiné |ETU004909 | Fait | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
