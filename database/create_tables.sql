@@ -17,6 +17,18 @@ CREATE TABLE `livreur` (
     `date_embauche` DATE         NOT NULL
 );
 
+CREATE TABLE `depot` (
+    `id`      INT          AUTO_INCREMENT PRIMARY KEY,
+    `nom`     VARCHAR(100) NOT NULL UNIQUE,
+    `adresse` VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE `zone_livraison` (
+    `id`   INT          AUTO_INCREMENT PRIMARY KEY,
+    `code` VARCHAR(30)  NOT NULL UNIQUE,
+    `nom`  VARCHAR(100) NOT NULL
+);
+
 CREATE TABLE `affectation` (
     `id`               INT  AUTO_INCREMENT PRIMARY KEY,
     `date_affectation` DATE NOT NULL,
