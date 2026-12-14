@@ -60,7 +60,7 @@
 | [x] | Modèle conceptuel de données (MCD) dessiné |ETU004909 | Fait | |
 | [x] | Modèle logique de données (MLD) rédigé |ETU004909 | Fait | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison |ETU004909 | Fait | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) |ETU004664 | Fait | |
 | [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |ETU004909 | Fait | |
 | [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |

@@ -48,3 +48,14 @@ CREATE TABLE `tournee` (
     CONSTRAINT `fk_tournee_affectation` FOREIGN KEY (`affectation_id`) REFERENCES `affectation`(`id`),
     CONSTRAINT `chk_tournee_dates` CHECK (`date_heure_fin` > `date_heure_debut`)
 );
+
+CREATE TABLE `depot_zone_distance` (
+    `id`          INT           AUTO_INCREMENT PRIMARY KEY,
+    `depot_id`    INT           NOT NULL,
+    `zone_id`     INT           NOT NULL,
+    `distance_km` DECIMAL(8, 2) NOT NULL,
+    UNIQUE (`depot_id`, `zone_id`),
+    CONSTRAINT `fk_dzd_depot` FOREIGN KEY (`depot_id`) REFERENCES `depot`(`id`),
+    CONSTRAINT `fk_dzd_zone`  FOREIGN KEY (`zone_id`)  REFERENCES `zone_livraison`(`id`),
+    CONSTRAINT `chk_distance_positive` CHECK (`distance_km` > 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
