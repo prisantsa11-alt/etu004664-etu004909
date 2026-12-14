@@ -59,3 +59,13 @@ CREATE TABLE `depot_zone_distance` (
     CONSTRAINT `fk_dzd_zone`  FOREIGN KEY (`zone_id`)  REFERENCES `zone_livraison`(`id`),
     CONSTRAINT `chk_distance_positive` CHECK (`distance_km` > 0)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `panne_moto` (
+    `id`             INT          AUTO_INCREMENT PRIMARY KEY,
+    `moto_id`        INT          NOT NULL,
+    `date_debut`     DATETIME     NOT NULL,
+    `date_fin`       DATETIME     NULL,
+    `description`    VARCHAR(255) NULL,
+    CONSTRAINT `fk_panne_moto` FOREIGN KEY (`moto_id`) REFERENCES `moto`(`id`),
+    CONSTRAINT `chk_panne_dates` CHECK (`date_fin` IS NULL OR `date_fin` > `date_debut`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
