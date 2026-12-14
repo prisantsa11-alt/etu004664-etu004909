@@ -45,9 +45,9 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [X] | Dépôt Git créé et partagé avec l'enseignant |ETU004664|Fait | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |ETU004664| Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |ETU004664| Fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [x] | Lecture complète du sujet et liste des questions au besoin |ETU004664-ETU004909| Fait | |
