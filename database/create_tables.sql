@@ -1,0 +1,38 @@
+CREATE DATABASE IF NOT EXISTS `livraison_tana`;
+USE `livraison_tana`;
+
+CREATE TABLE `moto` (
+    `id`               INT          AUTO_INCREMENT PRIMARY KEY,
+    `immatriculation`  VARCHAR(30)  NOT NULL UNIQUE,
+    `marque`           VARCHAR(100) NOT NULL,
+    `modele`           VARCHAR(100) NOT NULL,
+    `date_acquisition` DATE         NOT NULL
+);
+
+CREATE TABLE `livreur` (
+    `id`            INT          AUTO_INCREMENT PRIMARY KEY,
+    `nom`           VARCHAR(100) NOT NULL,
+    `prenom`        VARCHAR(100) NOT NULL,
+    `telephone`     VARCHAR(30)  NOT NULL UNIQUE,
+    `date_embauche` DATE         NOT NULL
+);
+
+CREATE TABLE `affectation` (
+    `id`               INT  AUTO_INCREMENT PRIMARY KEY,
+    `date_affectation` DATE NOT NULL,
+    `moto_id`          INT  NOT NULL,
+    `livreur_id`       INT  NOT NULL,
+    UNIQUE (`date_affectation`, `moto_id`),
+    UNIQUE (`date_affectation`, `livreur_id`),
+    CONSTRAINT `fk_affectation_moto` FOREIGN KEY (`moto_id`) REFERENCES `moto`(`id`),
+    CONSTRAINT `fk_affectation_livreur` FOREIGN KEY (`livreur_id`) REFERENCES `livreur`(`id`)
+);
+
+CREATE TABLE `tournee` (
+    `id`               INT      AUTO_INCREMENT PRIMARY KEY,
+    `affectation_id`   INT      NOT NULL,
+    `date_heure_debut` DATETIME NOT NULL,
+    `date_heure_fin`   DATETIME NOT NULL,
+    CONSTRAINT `fk_tournee_affectation` FOREIGN KEY (`affectation_id`) REFERENCES `affectation`(`id`),
+    CONSTRAINT `chk_tournee_dates` CHECK (`date_heure_fin` > `date_heure_debut`)
+);
