@@ -58,7 +58,7 @@
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |ETU004909| Fait | |
 | [x] | Modèle conceptuel de données (MCD) dessiné |ETU004909 | Fait | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [x] | Modèle logique de données (MLD) rédigé |ETU004909 | Fait | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
